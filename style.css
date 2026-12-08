@@ -1,0 +1,820 @@
+@import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;600&family=Aboreto&family=Abyssinica+SIL&family=Archivo:wght@900&display=swap');
+
+html,
+body {
+  background-color: #2E0101;
+  color: #FFFFFF;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+#bn-root, #bn-root * {
+  box-sizing: border-box;
+}
+
+#bn-root {
+  background-color: #2E0101;
+  color: #FFFFFF;
+  font-family: 'Abhaya Libre', Georgia, serif;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#bn-root .bn-container {
+  max-width: 1680px;
+  width: 100%;
+  margin: 0 auto;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 2-Spalten-Layout: 75% Links / 25% Rechts */
+#bn-root .bn-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(300px, 1fr);
+  flex: 1;
+}
+
+#bn-root .bn-main {
+  min-width: 0;
+  overflow: hidden;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+#bn-root .bn-topbar {
+  height: 56px;
+  padding: 0 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1E0101;
+}
+
+#bn-root .bn-brand {
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 20px;
+  letter-spacing: 0.18em;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+#bn-root .bn-nav {
+  display: flex;
+  gap: 24px;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+}
+
+#bn-root .bn-nav a {
+  color: #A3A3A3;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+#bn-root .bn-nav a:hover,
+#bn-root .bn-nav a.bn-active {
+  color: #ffffff;
+}
+
+/* Hero Section */
+#bn-root .bn-hero {
+  padding: 48px 40px 56px 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#bn-root .bn-hero-row1,
+#bn-root .bn-hero-row2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+#bn-root .bn-hero-row2 {
+  margin-top: 12px;
+}
+
+#bn-root .bn-hero-title {
+  font-family: 'Archivo', sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #FFE9DE;
+  margin: 0;
+  font-size: clamp(2.1rem, 4.3vw, 4.3rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+#bn-root .bn-mono {
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #A3A3A3;
+  text-transform: uppercase;
+}
+
+#bn-root .bn-loc span {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+#bn-root .bn-hero-sub {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+#bn-root .bn-editorial-lead {
+  font-size: 20px;
+  line-height: 1.55;
+  color: #A3A3A3;
+  max-width: 640px;
+  margin: 0;
+}
+
+/* Buttons */
+#bn-root .bn-btn-white {
+  display: inline-block;
+  padding: 13px 22px;
+  background: #ffffff;
+  color: #181818;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#bn-root .bn-btn-white:hover {
+  background: #C5B8A5;
+}
+
+#bn-root .bn-btn-outline,
+#bn-root .bn-btn-full {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  color: #ffffff;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#bn-root .bn-btn-full {
+  width: 100%;
+}
+
+#bn-root .bn-btn-outline:hover,
+#bn-root .bn-btn-full:hover {
+  background: #ffffff;
+  color: #181818;
+}
+
+/* Sektionen & Bilder */
+#bn-root .bn-section {
+  padding: 64px 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#bn-root .bn-gallery-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 40px;
+  align-items: start;
+}
+
+#bn-root .bn-about-split {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 40px;
+  align-items: start;
+}
+
+#bn-root .bn-fig-left,
+#bn-root .bn-subfig {
+  margin: 0;
+}
+
+#bn-root .bn-breeder-fig {
+  margin: 0 0 28px 0;
+}
+
+#bn-root .bn-fig-right {
+  margin-top: 90px;
+}
+
+#bn-root .bn-img-wrap {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #222222;
+}
+
+#bn-root .bn-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#bn-root .bn-aspect-4-5 { aspect-ratio: 4 / 5; }
+#bn-root .bn-aspect-16-10 { aspect-ratio: 16 / 10; }
+#bn-root .bn-aspect-16-9 { aspect-ratio: 16 / 9; margin-bottom: 24px; }
+#bn-root .bn-aspect-kitten { aspect-ratio: 4 / 4.6; margin-bottom: 16px; }
+
+#bn-root .bn-caption {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: #A3A3A3;
+}
+
+#bn-root .bn-tag {
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: #C5B8A5;
+  display: block;
+  margin-bottom: 12px;
+}
+
+#bn-root .bn-h2 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+}
+
+#bn-root .bn-caps-h2 {
+  font-family: 'Aboreto', serif;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0 0 24px 0;
+}
+
+#bn-root .bn-h3 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0 0 10px 0;
+}
+
+#bn-root .bn-p {
+  font-size: 18px;
+  line-height: 1.65;
+  color: #A3A3A3;
+  margin: 0 0 16px 0;
+}
+
+#bn-root .bn-philo-text {
+  margin-bottom: 40px;
+}
+
+/* Rasse Grid */
+#bn-root .bn-rasse-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#bn-root .bn-rasse-left {
+  padding: 40px;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(30, 30, 30, 0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#bn-root .bn-rasse-right {
+  padding: 40px;
+}
+
+#bn-root .bn-specs {
+  margin: 36px 0 0 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+}
+
+#bn-root .bn-specs div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+#bn-root .bn-specs dt { color: #A3A3A3; }
+#bn-root .bn-specs dd { color: #ffffff; margin: 0; }
+
+/* Aufzucht Checkliste */
+#bn-root .bn-aufzucht-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  gap: 16px;
+}
+
+#bn-root .bn-check-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#bn-root .bn-check-item {
+  padding: 32px;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#bn-root .bn-banner {
+  margin-top: 40px;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(30, 30, 30, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+#bn-root .bn-quote {
+  font-size: 22px;
+  font-style: italic;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+}
+
+/* Footer */
+#bn-root .bn-footer {
+  padding: 32px 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1E0101;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  color: #A3A3A3;
+}
+
+#bn-root .bn-footer-links {
+  display: flex;
+  gap: 24px;
+}
+
+#bn-root .bn-footer-links a {
+  color: #A3A3A3;
+  text-decoration: none;
+}
+
+#bn-root .bn-footer-links a:hover {
+  color: #ffffff;
+}
+
+/* Rechte Sidebar */
+#bn-root .bn-sidebar {
+  min-width: 0;
+  background: #3B0101;
+}
+
+#bn-root .bn-sidebar-top {
+  height: 56px;
+  padding: 0 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+
+#bn-root .bn-champagne { color: #C5B8A5; }
+
+#bn-root .bn-sidebar-feed {
+  padding: 20px;
+}
+
+#bn-root .bn-card {
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#bn-root .bn-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(24, 24, 24, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 4px 10px;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #C5B8A5;
+}
+
+#bn-root .bn-badge-muted { color: #A3A3A3; }
+
+#bn-root .bn-card-title {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+}
+
+#bn-root .bn-card-text {
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #A3A3A3;
+  margin: 0 0 12px 0;
+}
+
+#bn-root .bn-card-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+#bn-root .bn-ov-card:hover .bn-card-link,
+#bn-root .bn-card-anchor:hover .bn-card-link,
+#bn-root .bn-card-link:hover {
+  color: #C5B8A5;
+  transform: translateX(4px);
+}
+
+#bn-root .bn-muted,
+#bn-root .bn-card-link.bn-muted {
+  color: #A3A3A3;
+  transform: none;
+}
+
+#bn-root .bn-waitlist {
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(30, 30, 30, 0.6);
+}
+
+/* Formspree Formular-Styling im Editorial-Look */
+#bn-root .bn-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+#bn-root .bn-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+#bn-root .bn-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#bn-root .bn-label {
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: #C5B8A5;
+  text-transform: uppercase;
+}
+
+#bn-root .bn-input,
+#bn-root .bn-select,
+#bn-root .bn-textarea {
+  width: 100%;
+  padding: 11px 14px;
+  background: rgba(24, 24, 24, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  font-family: 'Abhaya Libre', Georgia, serif;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+#bn-root .bn-input::placeholder,
+#bn-root .bn-textarea::placeholder {
+  color: rgba(163, 163, 163, 0.65);
+}
+
+#bn-root .bn-input:focus,
+#bn-root .bn-select:focus,
+#bn-root .bn-textarea:focus {
+  border-color: #C5B8A5;
+  background: #181818;
+}
+
+#bn-root .bn-form-status {
+  display: none;
+  padding: 12px 14px;
+  border: 1px solid #C5B8A5;
+  background: rgba(24, 24, 24, 0.92);
+  font-family: 'Abyssinica SIL', serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  color: #FFE9DE;
+}
+
+#bn-root .bn-form-status.is-visible {
+  display: block;
+}
+
+/* Kitten-Seite: 7 Katzen in 2er-Reihen */
+#bn-root .bn-kitten-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 24px;
+  width: 100%;
+}
+
+#bn-root .bn-ov-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#bn-root .bn-ov-card .bn-card-anchor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+}
+
+#bn-root .bn-ov-card .bn-card-link {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+/* Scroll-to-Top Pfeil */
+.bn-scroll-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  background-color: #181818;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 1;
+  z-index: 999;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.bn-scroll-top:hover {
+  background-color: #ffffff;
+  color: #181818;
+  border-color: #ffffff;
+}
+
+/* Tablet / iPad (768px - 1199px) */
+@media (max-width: 1199px) and (min-width: 768px) {
+  #bn-root .bn-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #bn-root .bn-main {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  #bn-root .bn-sidebar {
+    width: 100%;
+  }
+
+  #bn-root .bn-sidebar-feed {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 28px;
+  }
+
+  #bn-root .bn-sidebar-feed .bn-card {
+    margin-bottom: 0;
+    padding-bottom: 16px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  #bn-root .bn-sidebar-feed .bn-card-title {
+    font-size: 20px;
+  }
+
+  #bn-root .bn-sidebar-feed .bn-waitlist {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+  }
+}
+
+/* iPad Hochformat (768px - 880px) */
+@media (max-width: 880px) and (min-width: 768px) {
+  #bn-root .bn-hero-row1,
+  #bn-root .bn-hero-row2,
+  #bn-root .bn-hero-sub,
+  #bn-root .bn-aufzucht-head,
+  #bn-root .bn-banner,
+  #bn-root .bn-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  #bn-root .bn-hero-title {
+    font-size: 42px;
+    white-space: normal;
+  }
+
+  #bn-root .bn-check-grid,
+  #bn-root .bn-gallery-grid,
+  #bn-root .bn-about-split,
+  #bn-root .bn-rasse-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  #bn-root .bn-rasse-left {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  #bn-root .bn-fig-right {
+    margin-top: 0;
+  }
+}
+
+/* Smartphones (bis 767px) */
+@media (max-width: 767px) {
+  #bn-root .bn-container {
+    border-left: none;
+    border-right: none;
+  }
+
+  #bn-root .bn-grid,
+  #bn-root .bn-gallery-grid,
+  #bn-root .bn-about-split,
+  #bn-root .bn-rasse-grid,
+  #bn-root .bn-check-grid,
+  #bn-root .bn-form-row {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: 1fr;
+  }
+
+  #bn-root .bn-kitten-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  #bn-root .bn-main {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  #bn-root .bn-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 16px 20px;
+    gap: 12px;
+  }
+
+  #bn-root .bn-nav {
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 11px;
+  }
+
+  #bn-root .bn-hero,
+  #bn-root .bn-section,
+  #bn-root .bn-rasse-left,
+  #bn-root .bn-rasse-right,
+  #bn-root .bn-check-item,
+  #bn-root .bn-footer {
+    padding: 28px 20px;
+  }
+
+  #bn-root .bn-hero-row1,
+  #bn-root .bn-hero-row2,
+  #bn-root .bn-hero-sub,
+  #bn-root .bn-aufzucht-head,
+  #bn-root .bn-banner,
+  #bn-root .bn-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  #bn-root .bn-hero-title {
+    font-size: clamp(28px, 8.5vw, 38px);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  #bn-root .bn-editorial-lead {
+    font-size: 17px;
+  }
+
+  #bn-root .bn-h2 {
+    font-size: 28px;
+  }
+
+  #bn-root .bn-caps-h2 {
+    font-size: 22px;
+  }
+
+  #bn-root .bn-fig-right {
+    margin-top: 24px;
+  }
+
+  #bn-root .bn-rasse-left {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  #bn-root .bn-btn-white,
+  #bn-root .bn-btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  #bn-root .bn-specs div {
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 12px;
+  }
+
+  #bn-root .bn-sidebar-feed {
+    padding: 20px;
+  }
+
+  .bn-scroll-top {
+    bottom: 16px;
+    right: 16px;
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+}
