@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt & Kitten-Anfrage — BRITISH NOBILITY Cattery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bn-root">
+    <div class="bn-container">
+      <div class="bn-grid">
+
+        <!-- LINKE HAUPTSPALTE -->
+        <main class="bn-main">
+
+          <!-- TOP BAR -->
+          <header class="bn-topbar">
+            <a href="index.html" class="bn-brand">BRITISH NOBILITY</a>
+            <nav aria-label="Hauptnavigation" class="bn-nav">
+              <a href="ueber-uns.html">ÜBER UNS</a>
+              <a href="index.html#rasse">DIE RASSE</a>
+              <a href="kitten.html">KITTEN</a>
+              <a href="kontakt.html" class="bn-active">KONTAKT</a>
+            </nav>
+          </header>
+
+          <!-- HERO SECTION -->
+          <section class="bn-hero">
+            <div class="bn-hero-row1">
+              <h1 class="bn-hero-title">KONTAKT</h1>
+              <div class="bn-mono bn-meta">[KENNENLERNEN & BEWERBUNG]</div>
+            </div>
+
+            <div class="bn-hero-row2">
+              <div class="bn-mono bn-loc">
+                <span>STANDORT:</span> POTSDAM · BRANDENBURG<br>
+                <span>E-MAIL:</span> INFO@BRITISH-NOBILITY.DE
+              </div>
+              <div class="bn-hero-title bn-hero-right">& ANFRAGE</div>
+            </div>
+
+            <div class="bn-hero-sub">
+              <p class="bn-editorial-lead">
+                Wir freuen uns über eine persönliche Vorstellung Ihrer Familie und Ihres Zuhauses. Erzählen Sie uns gerne etwas über sich, Ihren Alltag und ob bereits eine Samtpfote bei Ihnen lebt.
+              </p>
+            </div>
+          </section>
+
+          <!-- KONTAKTFORMULAR (FORMSPREE) -->
+          <section class="bn-section" style="border-bottom:none;">
+            <span class="bn-tag">[01 // KITTEN- & KENNENLERNANFRAGE]</span>
+            <h2 class="bn-h2">Schreiben Sie uns eine Nachricht</h2>
+
+            <form action="https://formspree.io/f/xaeolddk" method="POST" class="bn-form js-formspree-form" style="max-width:760px;">
+              <input type="hidden" name="_subject" value="Neue Kitten-Anfrage — British Nobility Cattery">
+
+              <div class="bn-form-row">
+                <div class="bn-field">
+                  <label class="bn-label" for="k-name">Vor- und Nachname *</label>
+                  <input class="bn-input" type="text" id="k-name" name="name" required placeholder="z.B. Familie Mustermann">
+                </div>
+                <div class="bn-field">
+                  <label class="bn-label" for="k-email">E-Mail-Adresse *</label>
+                  <input class="bn-input" type="email" id="k-email" name="email" required placeholder="name@beispiel.de">
+                </div>
+              </div>
+
+              <div class="bn-form-row">
+                <div class="bn-field">
+                  <label class="bn-label" for="k-phone">Telefonnummer (optional)</label>
+                  <input class="bn-input" type="tel" id="k-phone" name="telefon" placeholder="+49 ...">
+                </div>
+                <div class="bn-field">
+                  <label class="bn-label" for="k-kitten">Interesse an *</label>
+                  <select class="bn-select" id="k-kitten" name="interesse" required>
+                    <option value="Lord Arthur — Classic Blue">Lord Arthur — Classic Blue</option>
+                    <option value="Lady Clara — Silver Shaded">Lady Clara — Silver Shaded</option>
+                    <option value="Little Milo — Soft Lilac">Little Milo — Soft Lilac</option>
+                    <option value="Duchess Pippa — Blue Cream">Duchess Pippa — Blue Cream</option>
+                    <option value="Sir Oliver — Classic Blue">Sir Oliver — Classic Blue</option>
+                    <option value="Warteliste Frühjahrswurf 2027">Warteliste Frühjahrswurf 2027</option>
+                    <option value="Allgemeine Frage / Kennenlernen">Allgemeine Frage / Kennenlernen</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="bn-field">
+                <label class="bn-label" for="k-housing">Wohnsituation & Katzengesellschaft *</label>
+                <input class="bn-input" type="text" id="k-housing" name="wohnsituation" required placeholder="z.B. Wohnung mit gesichertem Balkon, bereits vorhandener BKH-Kater (2 Jahre)">
+              </div>
+
+              <div class="bn-field">
+                <label class="bn-label" for="k-message">Ihre persönliche Vorstellung *</label>
+                <textarea class="bn-textarea" id="k-message" name="nachricht" rows="6" required placeholder="Erzählen Sie uns gerne ein wenig über sich, Ihre Familie und Ihre Wünsche an Ihr zukünftiges Familienmitglied..."></textarea>
+              </div>
+
+              <div class="bn-form-status"></div>
+
+              <div>
+                <button type="submit" class="bn-btn-white">ANFRAGE UNVERBINDLICH SENDEN →</button>
+              </div>
+            </form>
+          </section>
+
+        </main>
+
+        <!-- RECHTE SIDEBAR -->
+        <aside aria-label="Direktkontakt" class="bn-sidebar">
+          <div class="bn-sidebar-top">
+            <span>DIREKTKONTAKT</span>
+            <span class="bn-champagne">[POTSDAM]</span>
+          </div>
+
+          <div class="bn-sidebar-feed">
+            <div style="padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid rgba(255,255,255,0.14);">
+              <span class="bn-tag">[BESUCHSTERMINE]</span>
+              <h3 class="bn-card-title">Kennenlernen vor Ort</h3>
+              <p class="bn-card-text" style="margin-bottom:0;">
+                Ab der 5. Lebenswoche und nach der ersten Impfung empfangen wir gerne ernsthafte Interessenten nach vorheriger Terminabsprache in Potsdam.
+              </p>
+            </div>
+
+            <dl class="bn-specs" style="margin-top:0;border-top:none;padding-top:0;margin-bottom:28px;">
+              <div><dt>E-MAIL:</dt><dd>INFO@BRITISH-NOBILITY.DE</dd></div>
+              <div><dt>STANDORT:</dt><dd>14469 POTSDAM</dd></div>
+              <div><dt>VEREIN:</dt><dd>1. DEKZV / FIFE</dd></div>
+              <div><dt>ANTWORTZEIT:</dt><dd>IN DER REGEL 24–48 STD.</dd></div>
+            </dl>
+
+            <div class="bn-waitlist">
+              <span class="bn-tag">[HINWEIS ZUR ABGABE]</span>
+              <h4 class="bn-h3">Keine Einzelhaltung</h4>
+              <p class="bn-p">Unsere Kitten ziehen ausschließlich zu einer bereits vorhandenen sozialen Katze oder gemeinsam als Geschwisterpaar aus.</p>
+              <a href="kitten.html" class="bn-card-link">ZU DEN AKTUELLEN KITTEN →</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+      <!-- FOOTER -->
+      <footer class="bn-footer">
+        <div>© 2026 BRITISH NOBILITY CATTERY — ALLE RECHTE VORBEHALTEN</div>
+        <div class="bn-footer-links">
+          <a href="impressum.html">IMPRESSUM</a>
+          <a href="datenschutz.html">DATENSCHUTZ</a>
+          <a href="index.html">STARTSEITE</a>
+        </div>
+      </footer>
+
+      <!-- SCROLL TO TOP BUTTON -->
+      <a href="#bn-root" class="bn-scroll-top" aria-label="Nach oben scrollen">↑</a>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.js-formspree-form').forEach(form => {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        const status = form.querySelector('.bn-form-status');
+        const originalText = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = 'WIRD GESENDET...';
+        status.classList.remove('is-visible');
+
+        try {
+          const response = await fetch(form.action, {
+            method: form.method,
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+          });
+
+          if (response.ok) {
+            status.textContent = 'VIELEN DANK! IHRE NACHRICHT WURDE ERFOLGREICH ÜBERMITTELT. WIR MELDEN UNS IN KÜRZE BEI IHNEN.';
+            status.classList.add('is-visible');
+            form.reset();
+          } else {
+            status.textContent = 'ES GAB EIN PROBLEM BEIM SENDEN. BITTE VERSUCHEN SIE ES ERNEUT ODER SCHREIBEN SIE UNS DIREKT PER E-MAIL.';
+            status.classList.add('is-visible');
+          }
+        } catch (err) {
+          status.textContent = 'VERBINDUNGSFEHLER — BITTE PRÜFEN SIE IHRE INTERNETVERBINDUNG.';
+          status.classList.add('is-visible');
+        } finally {
+          btn.disabled = false;
+          btn.textContent = originalText;
+        }
+      });
+    });
+  </script>
+</body>
+</html>
